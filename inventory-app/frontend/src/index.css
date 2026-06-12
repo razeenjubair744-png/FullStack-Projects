@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-aws-navy: #232f3e;
+  --color-aws-navy-dark: #131a22;
+  --color-aws-orange: #ec7211;
+  --color-aws-orange-hover: #eb5f07;
+  --color-aws-bg: #f2f3f3;
+  --color-aws-border: #eaeded;
+  --color-aws-blue: #0073bb;
+  --color-aws-text: #16191f;
+  
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  @apply bg-aws-bg text-aws-text font-sans antialiased dark:bg-slate-950 dark:text-slate-200;
+}
+
+
